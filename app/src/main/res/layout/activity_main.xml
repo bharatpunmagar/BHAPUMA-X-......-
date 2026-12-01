@@ -27,19 +27,31 @@
             android:text="@string/enable_bt" />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/picked"
+    <EditText
+        android:id="@+id/etName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/nothing"
-        android:textSize="16sp" />
+        android:hint="तपाईंको नाम" />
+
+    <EditText
+        android:id="@+id/etText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="सन्देश लेख्नुहोस्"
+        android:inputType="textMultiLine"
+        android:minLines="2" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/swOn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="System ON" />
 
     <Button
         android:id="@+id/btnPhoto"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
         android:text="@string/pick_photo" />
 
     <Button
@@ -48,18 +60,18 @@
         android:layout_height="wrap_content"
         android:text="@string/pick_voice" />
 
-    <Button
-        android:id="@+id/btnStart"
+    <TextView
+        android:id="@+id/picked"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:enabled="false"
-        android:text="@string/start" />
+        android:layout_marginTop="12dp"
+        android:text="@string/nothing"
+        android:textSize="14sp" />
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="12dp"
         android:layout_weight="1">
 
         <TextView
