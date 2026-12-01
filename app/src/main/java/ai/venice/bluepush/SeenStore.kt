@@ -5,10 +5,6 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 
-/**
- * भेटिएका MAC ठेगाना ३० दिनसम्म बचत गर्छ।
- * BT on मात्र भएको फोनलाई discoverable नभए पनि page गर्न यही आधार हो।
- */
 object SeenStore {
 
     private const val TTL = 30L * 24 * 3600 * 1000
@@ -47,9 +43,7 @@ object SeenStore {
 
     private fun write(ctx: Context, map: Map<String, Long>) {
         val arr = JSONArray()
-        map.forEach { (mac, ts) ->
-            arr.put(JSONObject().put("mac", mac).put("ts", ts))
-        }
+        map.forEach { (mac, ts) -> arr.put(JSONObject().put("mac", mac).put("ts", ts)) }
         runCatching { file(ctx).writeText(arr.toString()) }
     }
 }
