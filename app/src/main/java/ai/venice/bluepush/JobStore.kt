@@ -11,7 +11,7 @@ object JobStore {
 
     fun copy(ctx: Context, uri: Uri, audio: Boolean): File {
         val name = displayName(ctx, uri)
-            ?: if (audio) "venice-bata-swar.m4a" else "venice-bata-tasbir.jpg"
+            ?: if (audio) "swar.m4a" else "tasbir.jpg"
         val target = File(dir(ctx), sanitize(name))
         ctx.contentResolver.openInputStream(uri)!!.use { input ->
             target.outputStream().use { input.copyTo(it) }
